@@ -13,7 +13,6 @@ const Navigation: React.FC = () => {
     { href: '/', label: 'Search', icon: '🔍' },
     { href: '/marketplace', label: 'Marketplace', icon: '🏪' },
     { href: '/token', label: 'Token', icon: '🪙' },
-    { href: '/equity-search', label: 'Equity', icon: '📈' },
     { href: '/google-search-overlay', label: 'Overlay', icon: '🔗' },
     { href: '/vendors', label: 'Vendors', icon: '🏢' },
     { href: '/docs', label: 'Docs', icon: '📚' },
