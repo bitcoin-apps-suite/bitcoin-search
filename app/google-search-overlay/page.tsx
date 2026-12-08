@@ -1,6 +1,7 @@
 'use client'
 
 import React, { useState, useEffect } from 'react'
+import { Amendments, AmendmentMark, AMENDMENT_TEXT } from '@/components/Amendments';
 
 export default function GoogleSearchOverlay() {
   const [mounted, setMounted] = useState(false)
@@ -16,6 +17,7 @@ export default function GoogleSearchOverlay() {
   return (
     <div className="overlay-page">
       <div className="overlay-container">
+        <Amendments items={[AMENDMENT_TEXT.noOffer]} />
         {/* Hero Section */}
         <section className="overlay-hero">
           <h1>
@@ -251,12 +253,12 @@ export default function GoogleSearchOverlay() {
                 <div className="partnership-stream">
                   <h4>Technology Partners</h4>
                   <p>Search providers, cloud infrastructure, blockchain indexing services</p>
-                  <p className="partnership-value">Revenue sharing + equity participation</p>
+                  <p className="partnership-value"><del>Revenue sharing + equity participation</del> <AmendmentMark n={1} /></p>
                 </div>
                 <div className="partnership-stream featured">
-                  <h4>Investment Partners</h4>
-                  <p>VCs, crypto funds, strategic corporate investors</p>
-                  <p className="partnership-value">Series A: $5M for 20% equity</p>
+                  <h4><del>Investment Partners</del></h4>
+                  <p><del>VCs, crypto funds, strategic corporate investors</del></p>
+                  <p className="partnership-value"><del>Series A: $5M for 20% equity</del> <AmendmentMark n={1} /></p>
                 </div>
                 <div className="partnership-stream">
                   <h4>Enterprise Customers</h4>
@@ -267,7 +269,7 @@ export default function GoogleSearchOverlay() {
             </div>
 
             <div className="funding-use">
-              <h3>Use of Investment Capital</h3>
+              <h3><del>Use of Investment Capital</del> <AmendmentMark n={1} /></h3>
               <div className="funding-breakdown">
                 <div className="funding-item">
                   <h4>40% - Technology Development</h4>

@@ -1,6 +1,7 @@
 'use client'
 
 import React, { useState, useEffect } from 'react'
+import { Amendments, AmendmentMark, AMENDMENT_TEXT } from '@/components/Amendments';
 
 export default function EquitySearch() {
   const [mounted, setMounted] = useState(false)
@@ -16,6 +17,9 @@ export default function EquitySearch() {
   return (
     <div className="equity-page">
       <div className="equity-container">
+        <Amendments items={[AMENDMENT_TEXT.noDividends, AMENDMENT_TEXT.noOffer]} />
+        <p style={{ textAlign: 'center' }}>The whole page below is struck through. <AmendmentMark n={1} /> <AmendmentMark n={2} /></p>
+        <del style={{ display: 'block' }}>
         {/* Hero Section */}
         <section className="equity-hero">
           <h1>
@@ -393,6 +397,7 @@ export default function EquitySearch() {
             </div>
           </div>
         </section>
+        </del>
       </div>
 
       <style jsx>{`
