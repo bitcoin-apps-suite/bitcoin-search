@@ -17,7 +17,7 @@ export default function EquitySearch() {
   return (
     <div className="equity-page">
       <div className="equity-container">
-        <Amendments items={[AMENDMENT_TEXT.noDividends, AMENDMENT_TEXT.noOffer]} />
+        <Amendments items={[AMENDMENT_TEXT.noDividends, AMENDMENT_TEXT.noOffer, 'the "Equity" and "Equity Search" menu links to this page have been removed from the site navigation.']} />
         <p style={{ textAlign: 'center' }}>The whole page below is struck through. <AmendmentMark n={1} /> <AmendmentMark n={2} /></p>
         <del style={{ display: 'block' }}>
         {/* Hero Section */}

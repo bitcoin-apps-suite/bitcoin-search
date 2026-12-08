@@ -169,10 +169,6 @@ export default function TopMenuBar({ onOpenApp }: TopMenuBarProps) {
           action: () => window.location.href = '/'
         },
         { 
-          label: '📈 Equity Search', 
-          action: () => window.location.href = '/equity-search'
-        },
-        { 
           label: '🔗 Google Search Overlay', 
           action: () => window.location.href = '/google-search-overlay'
         },
